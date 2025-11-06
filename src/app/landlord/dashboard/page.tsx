@@ -27,8 +27,8 @@ export default function LandlordDashboardPage() {
             <Building2 className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">4</div>
-            <p className="text-xs text-muted-foreground">2 Rented, 2 Available</p>
+            <div className="text-2xl font-bold">0</div>
+            <p className="text-xs text-muted-foreground">0 Rented, 0 Available</p>
           </CardContent>
         </Card>
         <Card>
@@ -37,8 +37,8 @@ export default function LandlordDashboardPage() {
             <DollarSign className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">$9,300</div>
-            <p className="text-xs text-muted-foreground">from 2 active leases</p>
+            <div className="text-2xl font-bold">$0</div>
+            <p className="text-xs text-muted-foreground">from 0 active leases</p>
           </CardContent>
         </Card>
         <Card>
@@ -47,8 +47,8 @@ export default function LandlordDashboardPage() {
             <MessageSquare className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">3</div>
-            <p className="text-xs text-muted-foreground">2 Maintenance, 1 Inquiry</p>
+            <div className="text-2xl font-bold">0</div>
+            <p className="text-xs text-muted-foreground">0 Maintenance, 0 Inquiries</p>
           </CardContent>
         </Card>
       </div>
