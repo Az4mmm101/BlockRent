@@ -91,10 +91,10 @@ export const properties: Property[] = [
 
 export const adminAnalytics = {
     totalProperties: 0,
-    totalLandlords: 42,
-    totalTenants: 103,
-    activeLeases: 88,
-    monthlyVolume: 120500, // in USDC
+    totalLandlords: 0,
+    totalTenants: 0,
+    activeLeases: 0,
+    monthlyVolume: 0, // in USDC
 };
 
 export const rentHistory = [
