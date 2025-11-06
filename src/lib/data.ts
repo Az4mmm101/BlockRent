@@ -1,0 +1,120 @@
+import type { Property, User, Transaction } from './types';
+
+export const users: User[] = [
+  { id: '1', name: 'Alice Smith', role: 'Landlord', walletAddress: '0x123...abc', joinedDate: '2023-01-15', avatarUrl: 'https://i.pravatar.cc/150?u=alice' },
+  { id: '2', name: 'Bob Johnson', role: 'Tenant', walletAddress: '0x456...def', joinedDate: '2023-02-20', avatarUrl: 'https://i.pravatar.cc/150?u=bob' },
+  { id: '3', name: 'Charlie Brown', role: 'Landlord', walletAddress: '0x789...ghi', joinedDate: '2023-03-10', avatarUrl: 'https://i.pravatar.cc/150?u=charlie' },
+  { id: '4', name: 'Diana Prince', role: 'Tenant', walletAddress: '0xabc...jkl', joinedDate: '2023-04-05', avatarUrl: 'https://i.pravatar.cc/150?u=diana' },
+  { id: '5', name: 'Eve Williams', role: 'Tenant', walletAddress: '0xdef...mno', joinedDate: '2023-05-12', avatarUrl: 'https://i.pravatar.cc/150?u=eve' },
+];
+
+export const properties: Property[] = [
+  {
+    id: 'prop1',
+    title: 'Modern Downtown Loft',
+    address: '123 Main St, Metropolis',
+    rent: 2500,
+    status: 'Available',
+    imageUrlId: 'prop1',
+    landlord: users[0],
+    description: 'A beautiful and modern loft in the heart of the city, with stunning views and amenities.',
+    bedrooms: 2,
+    bathrooms: 2,
+    area: 1200,
+  },
+  {
+    id: 'prop2',
+    title: 'Cozy Suburban Home',
+    address: '456 Oak Ave, Suburbia',
+    rent: 1800,
+    status: 'Rented',
+    imageUrlId: 'prop2',
+    landlord: users[2],
+    description: 'A charming home perfect for a small family, located in a quiet and friendly neighborhood.',
+    bedrooms: 3,
+    bathrooms: 2.5,
+    area: 1800,
+  },
+  {
+    id: 'prop3',
+    title: 'Luxury Beachfront Villa',
+    address: '789 Ocean Dr, Paradise City',
+    rent: 5000,
+    status: 'Pending Approval',
+    imageUrlId: 'prop3',
+    landlord: users[0],
+    description: 'Experience luxury living with this exclusive beachfront villa. Private beach access and pool.',
+    bedrooms: 4,
+    bathrooms: 5,
+    area: 3500,
+  },
+  {
+    id: 'prop4',
+    title: 'Affordable Studio Apartment',
+    address: '101 Side St, Metropolis',
+    rent: 1200,
+    status: 'Available',
+    imageUrlId: 'prop4',
+    landlord: users[2],
+    description: 'A compact and affordable studio apartment, perfect for students or young professionals.',
+    bedrooms: 1,
+    bathrooms: 1,
+    area: 500,
+  },
+  {
+    id: 'prop5',
+    title: 'Rustic Cabin in the Woods',
+    address: '321 Pine Ln, Forest Retreat',
+    rent: 950,
+    status: 'Available',
+    imageUrlId: 'prop5',
+    landlord: users[0],
+    description: 'Escape the city in this cozy, rustic cabin. Surrounded by nature.',
+    bedrooms: 2,
+    bathrooms: 1,
+    area: 800,
+  },
+    {
+    id: 'prop6',
+    title: 'Penthouse with City View',
+    address: '999 Sky Tower, Metropolis',
+    rent: 7500,
+    status: 'Rented',
+    imageUrlId: 'prop6',
+    landlord: users[2],
+    description: 'Breathtaking panoramic views from this top-floor penthouse apartment.',
+    bedrooms: 3,
+    bathrooms: 3,
+    area: 2500,
+  },
+];
+
+export const adminAnalytics = {
+    totalProperties: 125,
+    totalLandlords: 42,
+    totalTenants: 103,
+    activeLeases: 88,
+    monthlyVolume: 120500, // in USDC
+};
+
+export const rentHistory = [
+    { name: 'Jan', revenue: 4000 },
+    { name: 'Feb', revenue: 3000 },
+    { name: 'Mar', revenue: 5000 },
+    { name: 'Apr', revenue: 4500 },
+    { name: 'May', revenue: 6000 },
+    { name: 'Jun', revenue: 5500 },
+    { name: 'Jul', revenue: 7000 },
+    { name: 'Aug', revenue: 6500 },
+    { name: 'Sep', revenue: 7200 },
+    { name: 'Oct', revenue: 8000 },
+    { name: 'Nov', revenue: 7800 },
+    { name: 'Dec', revenue: 9000 },
+];
+
+export const transactions: Transaction[] = [
+    { id: 'tx1', propertyTitle: 'Cozy Suburban Home', amount: 1800, type: 'Rent Payment', date: '2023-10-01', txHash: '0x12...a1' },
+    { id: 'tx2', propertyTitle: 'Modern Downtown Loft', amount: 2500, type: 'Deposit', date: '2023-09-28', txHash: '0x34...b2' },
+    { id: 'tx3', propertyTitle: 'Penthouse with City View', amount: 7500, type: 'Rent Payment', date: '2023-09-25', txHash: '0x56...c3' },
+    { id: 'tx4', propertyTitle: 'Modern Downtown Loft', amount: 1, type: 'Lease Creation', date: '2023-09-20', txHash: '0x78...d4' },
+];

@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Modern apartment building with glass facade",
+      "imageUrl": "https://images.unsplash.com/photo-1525953776754-6c4b7ee655ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcGFydG1lbnQlMjBidWlsZGluZ3xlbnwwfHx8fDE3NjIzODEyMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apartment building"
+    },
+    {
+      "id": "prop1",
+      "description": "A modern downtown loft with large windows",
+      "imageUrl": "https://images.unsplash.com/photo-1584706511518-3b746d511396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZG93bnRvd24lMjBsb2Z0fGVufDB8fHx8MTc2MjM1NzQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "downtown loft"
+    },
+    {
+      "id": "prop2",
+      "description": "A cozy suburban house with a green lawn",
+      "imageUrl": "https://images.unsplash.com/photo-1570905810373-a8ae44f954cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VidXJiYW4lMjBob21lfGVufDB8fHx8MTc2MjM2NjI3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suburban home"
+    },
+    {
+      "id": "prop3",
+      "description": "A luxury beachfront villa with an ocean view",
+      "imageUrl": "https://images.unsplash.com/photo-1729605412184-8d796f9c6f66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWFjaGZyb250JTIwdmlsbGF8ZW58MHx8fHwxNzYyMzkxODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beachfront villa"
+    },
+    {
+      "id": "prop4",
+      "description": "A small and affordable studio apartment",
+      "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHVkaW8lMjBhcGFydG1lbnR8ZW58MHx8fHwxNzYyNDE2NzIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "studio apartment"
+    },
+    {
+      "id": "prop5",
+      "description": "A rustic cabin in the woods",
+      "imageUrl": "https://images.unsplash.com/photo-1762021734865-86a256136c04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxydXN0aWMlMjBjYWJpbnxlbnwwfHx8fDE3NjI0MjA3NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rustic cabin"
+    },
+    {
+      "id": "prop6",
+      "description": "A penthouse apartment with a city skyline view",
+      "imageUrl": "https://images.unsplash.com/photo-1671712040394-c963de1f6de1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZW50aG91c2UlMjBhcGFydG1lbnR8ZW58MHx8fHwxNzYyMzc0NDQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "penthouse apartment"
+    }
+  ]
 }
