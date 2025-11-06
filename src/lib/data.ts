@@ -90,7 +90,7 @@ export const properties: Property[] = [
 ];
 
 export const adminAnalytics = {
-    totalProperties: 125,
+    totalProperties: 0,
     totalLandlords: 42,
     totalTenants: 103,
     activeLeases: 88,
