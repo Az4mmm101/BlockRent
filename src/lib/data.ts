@@ -113,8 +113,8 @@ export const rentHistory = [
 ];
 
 export const transactions: Transaction[] = [
-    { id: 'tx1', propertyTitle: 'Cozy Suburban Home', amount: 1800, type: 'Rent Payment', date: '2023-10-01', txHash: '0x12...a1' },
-    { id: 'tx2', propertyTitle: 'Modern Downtown Loft', amount: 2500, type: 'Deposit', date: '2023-09-28', txHash: '0x34...b2' },
-    { id: 'tx3', propertyTitle: 'Penthouse with City View', amount: 7500, type: 'Rent Payment', date: '2023-09-25', txHash: '0x56...c3' },
-    { id: 'tx4', propertyTitle: 'Modern Downtown Loft', amount: 1, type: 'Lease Creation', date: '2023-09-20', txHash: '0x78...d4' },
+    { id: 'tx1', propertyTitle: 'Cozy Suburban Home', amount: 0, type: 'Rent Payment', date: '2023-10-01', txHash: '0x12...a1' },
+    { id: 'tx2', propertyTitle: 'Modern Downtown Loft', amount: 0, type: 'Deposit', date: '2023-09-28', txHash: '0x34...b2' },
+    { id: 'tx3', propertyTitle: 'Penthouse with City View', amount: 0, type: 'Rent Payment', date: '2023-09-25', txHash: '0x56...c3' },
+    { id: 'tx4', propertyTitle: 'Modern Downtown Loft', amount: 0, type: 'Lease Creation', date: '2023-09-20', txHash: '0x78...d4' },
 ];
